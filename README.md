@@ -4,6 +4,9 @@
 
 Built for the **[Ramp x BBS Hackathon](https://luma.com/1gj6jag5?tk=2gRVDS)**. Tally is a working, clickable front-end prototype with two roles (partner and employee), seeded demo data, and a full monthly billing cycle you can walk through end to end.
 
+🌐 **Live app:** [tally-invoicing.vercel.app](https://tally-invoicing.vercel.app)  
+📂 **Figma:** [figma.com/design/tally](https://www.figma.com/design/eWPRE9opW6vilWvEk4bOZB/Tally--BBS-x-Ramp-Hackathon?node-id=40-4&t=ak10CWCbq06h8kiQ-1)
+
 ![Invoice review: Tally asks "Did Nora mean 2 hours, not 20?" and shows the $12,400 → $1,240 impact](docs/screenshots/partner-invoice-review.png)
 
 
@@ -94,21 +97,29 @@ The centerpiece. When the partner opens an invoice, Tally works through each iss
 
 ### Partner view
 
-| | |
-|---|---|
-| **Home**: the next action first, with review and reminder cards that say exactly what's waiting. | **Clients & Projects**: each project's status at a glance. A project still missing time offers "Remind Ryan" instead of "Review invoice". |
-| ![Partner Home](docs/screenshots/partner-home.png) | ![Clients & Projects](docs/screenshots/partner-projects.png) |
-| **Time Entries**: every submitted hour in one table, filtered to the current billing period by default, with entries that need review marked. | **Manage Team**: who has submitted, who is due soon, and one button to remind everyone outstanding. |
-| ![Time Entries](docs/screenshots/partner-time-entries.png) | ![Manage Team](docs/screenshots/partner-manage-team.png) |
-| **Approved Invoices**: the current cycle, then a read-only archive of past months. | |
-| ![Approved Invoices](docs/screenshots/partner-approved-invoices.png) | |
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Home</b>: the next action first, with review and reminder cards that say exactly what's waiting.<br><br><img src="docs/screenshots/partner-home.png" alt="Partner Home"></td>
+    <td width="50%" valign="top"><b>Clients &amp; Projects</b>: each project's status at a glance. A project still missing time offers "Remind Ryan" instead of "Review invoice".<br><br><img src="docs/screenshots/partner-projects.png" alt="Clients &amp; Projects"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Time Entries</b>: every submitted hour in one table, filtered to the current billing period by default, with entries that need review marked.<br><br><img src="docs/screenshots/partner-time-entries.png" alt="Time Entries"></td>
+    <td width="50%" valign="top"><b>Manage Team</b>: who has submitted, who is due soon, and one button to remind everyone outstanding.<br><br><img src="docs/screenshots/partner-manage-team.png" alt="Manage Team"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Approved Invoices</b>: the current cycle, then a read-only archive of past months.<br><br><img src="docs/screenshots/partner-approved-invoices.png" alt="Approved Invoices"></td>
+    <td width="50%"></td>
+  </tr>
+</table>
 
 ### Employee view
 
-| | |
-|---|---|
-| **Home**: upload this month's timesheet, and see questions from the partner. | **Messages**: the partner's question arrives with the time entry attached, ready for a reply. |
-| ![Employee Home](docs/screenshots/employee-home.png) | ![Employee Messages](docs/screenshots/employee-messages.png) |
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Home</b>: upload this month's timesheet, and see questions from the partner.<br><br><img src="docs/screenshots/employee-home.png" alt="Employee Home"></td>
+    <td width="50%" valign="top"><b>Messages</b>: the partner's question arrives with the time entry attached, ready for a reply.<br><br><img src="docs/screenshots/employee-messages.png" alt="Employee Messages"></td>
+  </tr>
+</table>
 
 ## A walkthrough of the billing cycle
 
