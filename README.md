@@ -6,7 +6,7 @@ Built for the **[Ramp x BBS Hackathon](https://luma.com/1gj6jag5?tk=2gRVDS)**. T
 
 ![Invoice review: Tally asks "Did Nora mean 2 hours, not 20?" and shows the $12,400 → $1,240 impact](docs/screenshots/partner-invoice-review.png)
 
----
+
 
 ## Table of contents
 
@@ -23,7 +23,7 @@ Built for the **[Ramp x BBS Hackathon](https://luma.com/1gj6jag5?tk=2gRVDS)**. T
 11. [Project structure](#project-structure)
 12. [Scope and limitations](#scope-and-limitations)
 
----
+
 
 ## The problem
 
@@ -58,10 +58,8 @@ Use the **View as Partner / View as Employee** switch in the top bar to move bet
 ### 2. Invoice review with Tally
 The centerpiece. When the partner opens an invoice, Tally works through each issue it found and turns it into **one plain yes/no question**:
 
-> **Did Nora mean 2 hours, not 20?**
-> Nora Chen · Fri, May 16 · "Emails and follow up"
-> Hours 20 → 2 · Client billed $12,400 → $1,240
-> **[Change to 2 hours]** **[20 is correct]** · More options ▾
+> Did Nora mean 2 hours, not 20?\
+> **[Change to 2 hours]** **[20 is correct]**
 
 - Issue types: likely hours typos, vague descriptions, days over the firm's daily-hours limit, and warnings the employee already confirmed.
 - Every question shows the **dollar impact** before the partner decides.
@@ -92,8 +90,6 @@ The centerpiece. When the partner opens an invoice, Tally works through each iss
 - **Team**: add and remove members. **Integrations**: simulated Gmail connect. **Data & privacy**: clear Tally's working data.
 - Personal **Profile** and **Notifications** settings for both roles.
 
----
-
 ## Screenshots
 
 ### Partner view
@@ -113,8 +109,6 @@ The centerpiece. When the partner opens an invoice, Tally works through each iss
 |---|---|
 | **Home**: upload this month's timesheet, and see questions from the partner. | **Messages**: the partner's question arrives with the time entry attached, ready for a reply. |
 | ![Employee Home](docs/screenshots/employee-home.png) | ![Employee Messages](docs/screenshots/employee-messages.png) |
-
----
 
 ## A walkthrough of the billing cycle
 
@@ -136,7 +130,6 @@ A five-minute demo path:
 
 The demo clock is fixed at **June 1, 2025**, reviewing **May 2025** time, with timesheets due June 3.
 
----
 
 ## Product decisions
 
@@ -153,7 +146,6 @@ The full record lives in [`ITERATIONS.md`](ITERATIONS.md). A few that shaped the
 | **Home leads with the next action**, not a dashboard of stats. | Both roles should reach their main job in one click. |
 | **Accessibility floor.** 12px minimum text, WCAG AA contrast, visible focus rings, `prefers-reduced-motion` respected. | The audience includes older firm owners. Readability is part of trust in a financial tool. |
 
----
 
 ## Tech stack
 
@@ -171,7 +163,6 @@ The full record lives in [`ITERATIONS.md`](ITERATIONS.md). A few that shaped the
 
 There is **no backend**. All data is seeded in the browser so the prototype can be demoed anywhere with no setup.
 
----
 
 ## How it was built
 
@@ -182,7 +173,6 @@ There is **no backend**. All data is seeded in the browser so the prototype can 
 5. **Restyle and iterate.** The app was restyled onto a token-based design system, then refined over 11 rounds of owner feedback: navigation, review panel, messaging, team reminders, settings, and a dedicated copy-reduction pass. Each round is documented with *what changed, why, and who it helps* in [`ITERATIONS.md`](ITERATIONS.md), including ideas that were tried and reverted.
 6. **Verify every change.** Every change was checked with a full TypeScript build, and most were checked in the browser.
 
----
 
 ## Architecture
 
@@ -213,7 +203,6 @@ There is **no backend**. All data is seeded in the browser so the prototype can 
 - **Shared building blocks**: one table style (`tableStyles.ts`), one dialog (`Modal.tsx`, which returns focus to its trigger on close), one pill, one button set.
 - **Closed cycles** live separately in `src/data/history.ts` and render read-only.
 
----
 
 ## Running it locally
 
@@ -229,7 +218,6 @@ npm run lint      # run Oxlint
 
 Demo data resets on every page reload.
 
----
 
 ## Project structure
 
@@ -257,7 +245,6 @@ ITERATIONS.md               # design iterations: what changed, why, who it helps
 docs/screenshots/           # README screenshots of the current app
 ```
 
----
 
 ## Scope and limitations
 
